@@ -32,16 +32,6 @@ This project was inspired by CS50's older Mashup problem, but rebuilt from scrat
 
 ---
 
-## Screenshots
-
-Add screenshots here after pushing the project.
-
-```markdown
-![Mashup News Map Screenshot](screenshots/mashup-home.png)
-```
-
----
-
 ## Project Structure
 
 ```text
