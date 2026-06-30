@@ -67,12 +67,9 @@ US.zip
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY_NAME.git
-cd YOUR_REPOSITORY_NAME
+git clone https://github.com/jason1511/mashup.git
+cd mashup
 ```
-
-Replace `YOUR_USERNAME` and `YOUR_REPOSITORY_NAME` with your GitHub details.
-
 ---
 
 ### 2. Create a virtual environment
@@ -253,12 +250,6 @@ Frontend updates map, markers, and article list
 ## Portfolio Description
 
 Mashup News Map is a full-stack Flask application that combines SQLite location data, Google Maps, and Google News RSS. Users can search for US cities or ZIP codes, view nearby places on an interactive map, and read local news articles for selected locations. The project demonstrates backend API development, database querying, frontend JavaScript, third-party API integration, and asynchronous JSON communication.
-
----
-
-## Resume Bullet
-
-Built a full-stack Flask web app that integrates SQLite, Google Maps, and Google News RSS to provide location-based search, interactive map markers, and local news article discovery through JSON API routes.
 
 ---
 
