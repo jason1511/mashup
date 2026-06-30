@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.local
+
+# Database and imported data
+*.db
+*.sqlite
+*.sqlite3
+US.txt
+US.zip
+
+# Flask
+instance/
+.webassets-cache
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local notes / unused files
+DO NOT USE*.txt
+ALSO DO NOT USE DEMO*.txt

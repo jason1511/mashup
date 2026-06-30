@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mashup News Map</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <main class="app-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <p class="eyebrow">Full-stack Flask Project</p>
+                <h1>Mashup News Map</h1>
+                <p>
+                    Search a US city or ZIP code, explore nearby places, and read local news from the map.
+                </p>
+            </div>
+
+            <section class="search-panel">
+                <label for="searchInput">Search location</label>
+
+                <div class="search-row">
+                    <input
+                        id="searchInput"
+                        type="text"
+                        placeholder="Try Cambridge, Boston, or 02138"
+                        autocomplete="off"
+                    >
+                    <button id="searchButton">Search</button>
+                </div>
+
+                <div id="searchResults" class="search-results"></div>
+            </section>
+
+            <section class="info-panel">
+                <h2>Selected place</h2>
+                <div id="placeDetails" class="place-details">
+                    <p>No place selected yet.</p>
+                </div>
+
+                <h2>Articles</h2>
+                <div id="articles" class="articles">
+                    <p>Click a marker to load local articles.</p>
+                </div>
+            </section>
+        </aside>
+
+        <section class="map-panel">
+            <div id="map"></div>
+        </section>
+    </main>
+
+    <script>
+        window.GOOGLE_MAPS_API_KEY = "{{ api_key }}";
+    </script>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+    <script
+        async
+        defer
+        src="https://maps.googleapis.com/maps/api/js?key={{ api_key }}&libraries=marker&callback=initMap">
+    </script>
+</body>
+</html>
